@@ -1,0 +1,41 @@
+[
+    {
+        "Candidate": "resume1.txt",
+        "Score": 87.36,
+        "Skills": [
+            "python",
+            "sql",
+            "flask",
+            "machine learning",
+            "git"
+        ],
+        "Experience": 2,
+        "Education": "Bachelor",
+        "Reason": "Matched using TF-IDF, Skills, Education and Experience"
+    },
+    {
+        "Candidate": "resume3.txt",
+        "Score": 78.49,
+        "Skills": [
+            "python",
+            "django",
+            "machine learning",
+            "git",
+            "rest api"
+        ],
+        "Experience": 1,
+        "Education": "B.E",
+        "Reason": "Matched using TF-IDF, Skills, Education and Experience"
+    },
+    {
+        "Candidate": "resume2.txt",
+        "Score": 76.42,
+        "Skills": [
+            "java",
+            "sql"
+        ],
+        "Experience": 1,
+        "Education": "B.Tech",
+        "Reason": "Matched using TF-IDF, Skills, Education and Experience"
+    }
+]

@@ -1,0 +1,6 @@
+PyPDF2
+Python-docx
+numpy
+python-dotenv
+pandas
+scikit-learn

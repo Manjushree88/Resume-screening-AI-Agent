@@ -1,0 +1,18 @@
+Name: David Kumar
+
+Skills
+Java
+Spring Boot
+SQL
+
+Education
+B.Tech Information Science
+
+Experience
+1 Year Java Developer
+
+Projects
+Bank Management System
+
+Certifications
+Java Programming

@@ -1,0 +1,24 @@
+JOB TITLE: Python Full Stack Developer
+
+Required Skills:
+- Python
+- Flask
+- Django
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Git
+- REST API
+- Machine Learning
+
+Preferred Skills:
+- Communication
+- Teamwork
+- Problem Solving
+
+Education:
+Bachelor's Degree in Computer Science, Information Science, Artificial Intelligence or related field.
+
+Experience:
+0–2 years in Python Development.

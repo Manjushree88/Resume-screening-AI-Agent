@@ -1,0 +1,22 @@
+Name: John Doe
+
+Skills
+Python
+Flask
+SQL
+Git
+Machine Learning
+
+Education
+Bachelor of Engineering in Computer Science
+
+Experience
+2 Years Python Developer
+
+Projects
+Resume Screening AI
+Hospital Management System
+
+Certifications
+Python Essentials
+AWS Cloud Practitioner

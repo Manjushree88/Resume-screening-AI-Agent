@@ -1,0 +1,20 @@
+Name: Sara Ali
+
+Skills
+Python
+Django
+REST API
+Git
+Machine Learning
+
+Education
+B.E Artificial Intelligence
+
+Experience
+1 Year AI Engineer
+
+Projects
+Crop Recommendation System
+
+Certifications
+Python Essentials

@@ -1,0 +1,4 @@
+Candidate,Score,Skills,Experience,Education,Reason
+resume1.txt,87.36,"['python', 'sql', 'flask', 'machine learning', 'git']",2,Bachelor,"Matched using TF-IDF, Skills, Education and Experience"
+resume3.txt,78.49,"['python', 'django', 'machine learning', 'git', 'rest api']",1,B.E,"Matched using TF-IDF, Skills, Education and Experience"
+resume2.txt,76.42,"['java', 'sql']",1,B.Tech,"Matched using TF-IDF, Skills, Education and Experience"
